@@ -28,15 +28,39 @@ Bootcamp Initialization (12~15 hours)
 
 ## 我所使用的电脑以及软件环境
 git version 2.50.1 (Apple Git-155)
-Python 3.9.6
-PHP 7.4.33
+Python 3.13.14
+PHP PHP 8.5.8
 Composer version 2.9.7
 node v25.7.0
 npm 11.10.1
 Homebrew 5.1.7
 Docker version 29.6.1
 code 1.127.0
+gh version 2.96.0
 
 Mac mini M1
 RAM 8G
 macOS Tahoe Version 26.5.1
+
+## 项目的目录结构
+/
+│
+├── README.md
+├── ROADMAP.md
+├── CHANGELOG.md
+├── VISION.md
+├── ARCHITECTURE.md
+├── SECURITY.md
+│
+├── docs/
+├── labs/
+├── tools/
+├── platform/
+├── infrastructure/
+└── .github/
+
+### GitHub Engineering Setup
+.github/
+├── ISSUE_TEMPLATE/
+├── PULL_REQUEST_TEMPLATE.md
+└── workflows/
