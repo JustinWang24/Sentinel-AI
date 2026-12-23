@@ -1,0 +1,27 @@
+{
+  "name": "sentinel-ai",
+  "version": "0.1.0",
+  "description": "AI-powered Application Security Platform",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JustinWang24/Sentinel-AI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/JustinWang24/Sentinel-AI/issues"
+  },
+  "homepage": "https://github.com/JustinWang24/Sentinel-AI#readme",
+  "private": true,
+  "engines": {
+    "node": ">=26.15.1 <27",
+    "npm": ">=11.21.3 <12"
+  }
+}
