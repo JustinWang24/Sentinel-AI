@@ -1,7 +1,9 @@
 # Lesson 1: CSAI-000
+
 Bootcamp Initialization (12~15 hours)
 
 ## 学习目标:
+
 ✅ 企业级开发环境
 ✅ Bootcamp Framework
 ✅ Git Workflow
@@ -27,6 +29,7 @@ Bootcamp Initialization (12~15 hours)
 说明这周还没有真正完成。
 
 ## 我所使用的电脑以及软件环境
+
 git version 2.50.1 (Apple Git-155)
 Python 3.13.14
 PHP PHP 8.5.8
@@ -43,6 +46,7 @@ RAM 8G
 macOS Tahoe Version 26.5.1
 
 ## 项目的目录结构
+
 /
 │
 ├── README.md
@@ -60,6 +64,7 @@ macOS Tahoe Version 26.5.1
 └── .github/
 
 ### GitHub Engineering Setup
+
 .github/
 ├── ISSUE_TEMPLATE/
 ├── PULL_REQUEST_TEMPLATE.md

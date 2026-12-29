@@ -1,0 +1,25 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+
+# Build artifacts
+dist/
+*.tsbuildinfo
+
+# Test and coverage artifacts
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+**/__pycache__/
+
+# Dependency lock files
+package-lock.json
+uv.lock
+
+# Local environment files
+.env
+.env.*
+!.env.example

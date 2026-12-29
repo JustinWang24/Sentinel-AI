@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug TypeScript: Native",
+      "type": "node",
+      "request": "launch",
+      "runtimeVersion": "26.15.1",
+      "program": "${file}",
+      "sourceMaps": false,
+      "outFiles": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug TypeScript: Compiled",
+      "preLaunchTask": "TypeScript: Build",
+      "type": "node",
+      "request": "launch",
+      "runtimeVersion": "26.15.1",
+      "program": "${workspaceFolder}/dist/${relativeFileDirname}/${fileBasenameNoExtension}.js",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/dist/**/*.js"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
